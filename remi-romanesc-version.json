@@ -12,14 +12,16 @@
       "minimumVersion": "3.0.0",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.xvs.RemiRomanesc&pcampaignid=web_share",
       "forceUpdate": true,
-      "updateMessage": "REMINET 2.0 este disponibil în Google Play. Actualizează jocul pentru a continua."
+      "updateMessage": "REMINET 2.0 este disponibil în Google Play. Actualizează jocul pentru a continua.",
+      "interstitialEveryRounds": 2
     },
     "ios": {
       "latestVersion": "3.0.0",
       "minimumVersion": "3.0.0",
       "storeUrl": "https://apps.apple.com/app/id6759965940",
       "forceUpdate": true,
-      "updateMessage": "REMINET 2.0 este disponibil în App Store. Actualizează jocul pentru a continua."
+      "updateMessage": "REMINET 2.0 este disponibil în App Store. Actualizează jocul pentru a continua.",
+      "interstitialEveryRounds": 2
     }
   }
 }
