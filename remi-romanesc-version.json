@@ -16,8 +16,8 @@
       "interstitialEveryRounds": 2
     },
     "ios": {
-      "latestVersion": "3.0.0",
-      "minimumVersion": "3.0.0",
+      "latestVersion": "3.1.0",
+      "minimumVersion": "3.1.0",
       "storeUrl": "https://apps.apple.com/app/id6759965940",
       "forceUpdate": true,
       "updateMessage": "REMINET 2.0 este disponibil în App Store. Actualizează jocul pentru a continua.",
