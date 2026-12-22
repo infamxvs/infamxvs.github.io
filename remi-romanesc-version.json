@@ -5,7 +5,8 @@
       "minimumVersion": "3.1.0",
       "storeUrl": "ms-windows-store://pdp/?productid=9N5860K018PG",
       "forceUpdate": true,
-      "updateMessage": "REMINET 2.0 este disponibil în Microsoft Store. Actualizează jocul pentru a continua."
+      "updateMessage": "REMINET 2.0 este disponibil în Microsoft Store. Actualizează jocul pentru a continua.",
+      "singleplayerStrategy2027Percent": 50
     },
     "android": {
       "latestVersion": "3.1.0",
@@ -17,7 +18,9 @@
       "tableBannerIntervalSeconds": 60,
       "tableBannerVisibleSeconds": 3,
       "menuBannerIntervalSeconds": 60,
-      "menuBannerVisibleSeconds": 3
+      "menuBannerVisibleSeconds": 3,
+      "singleplayerStrategy2027Percent": 50,
+      "publicStrategy2027Percent": 50
     },
     "ios": {
       "latestVersion": "3.1.0",
@@ -29,7 +32,9 @@
       "tableBannerIntervalSeconds": 60,
       "tableBannerVisibleSeconds": 3,
       "menuBannerIntervalSeconds": 60,
-      "menuBannerVisibleSeconds": 3
+      "menuBannerVisibleSeconds": 3,
+      "singleplayerStrategy2027Percent": 50,
+      "publicStrategy2027Percent": 50
     }
   }
 }
