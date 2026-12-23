@@ -5,7 +5,7 @@
       "minimumVersion": "3.1.0",
       "storeUrl": "ms-windows-store://pdp/?productid=9N5860K018PG",
       "forceUpdate": true,
-      "updateMessage": "REMINET 2.0 este disponibil în Microsoft Store. Actualizează jocul pentru a continua.",
+      "updateMessage": "O nouă versiune este disponibilă în Microsoft Store. Actualizează jocul pentru a continua.",
       "singleplayerStrategy2027Percent": 50
     },
     "android": {
@@ -13,7 +13,7 @@
       "minimumVersion": "3.2.0",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.xvs.RemiRomanesc&pcampaignid=web_share",
       "forceUpdate": true,
-      "updateMessage": "REMINET 2.0 este disponibil în Google Play. Actualizează jocul pentru a continua.",
+      "updateMessage": "O nouă versiune este disponibilă în Google Play. Actualizează jocul pentru a continua.",
       "interstitialEveryRounds": 2,
       "tableBannerIntervalSeconds": 60,
       "tableBannerVisibleSeconds": 3,
@@ -27,7 +27,7 @@
       "minimumVersion": "3.1.0",
       "storeUrl": "https://apps.apple.com/app/id6759965940",
       "forceUpdate": true,
-      "updateMessage": "REMINET 2.0 este disponibil în App Store. Actualizează jocul pentru a continua.",
+      "updateMessage": "O nouă versiune este disponibilă în App Store. Actualizează jocul pentru a continua.",
       "interstitialEveryRounds": 2,
       "tableBannerIntervalSeconds": 60,
       "tableBannerVisibleSeconds": 3,
