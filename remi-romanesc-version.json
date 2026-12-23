@@ -1,8 +1,8 @@
 {
   "platforms": {
     "windows": {
-      "latestVersion": "3.1.0",
-      "minimumVersion": "3.1.0",
+      "latestVersion": "3.2.0",
+      "minimumVersion": "3.2.0",
       "storeUrl": "ms-windows-store://pdp/?productid=9N5860K018PG",
       "forceUpdate": true,
       "updateMessage": "O nouă versiune este disponibilă în Microsoft Store. Actualizează jocul pentru a continua.",
