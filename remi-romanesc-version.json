@@ -9,8 +9,8 @@
       "singleplayerStrategy2027Percent": 50
     },
     "android": {
-      "latestVersion": "3.1.0",
-      "minimumVersion": "3.1.0",
+      "latestVersion": "3.2.0",
+      "minimumVersion": "3.2.0",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.xvs.RemiRomanesc&pcampaignid=web_share",
       "forceUpdate": true,
       "updateMessage": "REMINET 2.0 este disponibil în Google Play. Actualizează jocul pentru a continua.",
