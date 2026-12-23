@@ -23,8 +23,8 @@
       "publicStrategy2027Percent": 50
     },
     "ios": {
-      "latestVersion": "3.1.0",
-      "minimumVersion": "3.1.0",
+      "latestVersion": "3.2.0",
+      "minimumVersion": "3.2.0",
       "storeUrl": "https://apps.apple.com/app/id6759965940",
       "forceUpdate": true,
       "updateMessage": "O nouă versiune este disponibilă în App Store. Actualizează jocul pentru a continua.",
